@@ -1,51 +1,52 @@
+
 {
   "placeholderImages": [
     {
       "id": "mercury-main",
       "description": "A view of Mercury's cratered surface.",
-      "imageUrl": "https://picsum.photos/seed/mercury-main/800/800",
+      "imageUrl": "https://images.unsplash.com/photo-1692563786689-f9b290c610e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWVyY3VyeSUyMHBsYW5ldHxlbnwwfHx8fDE3NTgwMDIzNTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "mercury planet"
     },
     {
       "id": "venus-main",
       "description": "Venus shrouded in its thick, toxic atmosphere.",
-      "imageUrl": "https://picsum.photos/seed/venus-main/800/800",
+      "imageUrl": "https://images.unsplash.com/photo-1590907043334-8eba76905b92?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx2ZW51cyUyMHBsYW5ldHxlbnwwfHx8fDE3NTgwMDIzNTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "venus planet"
     },
     {
       "id": "earth-main",
       "description": "The Earth as seen from space, the 'Blue Marble'.",
-      "imageUrl": "https://picsum.photos/seed/earth-main/800/800",
+      "imageUrl": "https://images.unsplash.com/photo-1663427929917-333d88949f7a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxlYXJ0aCUyMHNwYWNlfGVufDB8fHx8MTc1ODAwMjM1M3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "earth space"
     },
     {
       "id": "mars-main",
       "description": "The red planet Mars, showing its polar ice cap.",
-      "imageUrl": "https://picsum.photos/seed/mars-main/800/800",
+      "imageUrl": "https://images.unsplash.com/photo-1590907043334-8eba76905b92?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtYXJzJTIwcGxhbmV0fGVufDB8fHx8MTc1ODAwMjM1M3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "mars planet"
     },
     {
       "id": "jupiter-main",
       "description": "Jupiter and its Great Red Spot.",
-      "imageUrl": "https://picsum.photos/seed/jupiter-main/800/800",
+      "imageUrl": "https://images.unsplash.com/photo-1630839437035-dac17da580d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxqdXBpdGVyJTIwcGxhbmV0fGVufDB8fHx8MTc1ODAwMjM1M3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "jupiter planet"
     },
     {
       "id": "saturn-main",
       "description": "Saturn and its prominent ring system.",
-      "imageUrl": "https://picsum.photos/seed/saturn-main/800/800",
+      "imageUrl": "https://images.unsplash.com/photo-1676944229904-1eb603a64056?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzYXR1cm4lMjBwbGFuZXR8ZW58MHx8fHwxNzU4MDAyMzUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "saturn planet"
     },
     {
       "id": "uranus-main",
       "description": "The pale blue-green sphere of Uranus.",
-      "imageUrl": "https://picsum.photos/seed/uranus-main/800/800",
+      "imageUrl": "https://images.unsplash.com/photo-1639921884918-8d28ab2e39a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx1cmFudXMlMjBwbGFuZXR8ZW58MHx8fHwxNzU4MDAyMzUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "uranus planet"
     },
     {
       "id": "neptune-main",
       "description": "The deep blue of Neptune with faint clouds.",
-      "imageUrl": "https://picsum.photos/seed/neptune-main/800/800",
+      "imageUrl": "https://images.unsplash.com/photo-1639477878754-4119b60fb02a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxuZXB0dW5lJTIwcGxhbmV0fGVufDB8fHx8MTc1ODAwMjM1M3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "neptune planet"
     },
     {
@@ -98,3 +99,5 @@
     }
   ]
 }
+
+    
