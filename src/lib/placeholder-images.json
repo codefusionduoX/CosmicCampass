@@ -75,13 +75,13 @@
     {
       "id": "jupiter-1",
       "description": "A close-up of the swirling clouds of Jupiter.",
-      "imageUrl": "https://picsum.photos/seed/jupiter-1/600/400",
+      "imageUrl": "https://images.unsplash.com/photo-1680187032065-c3c949fd3a52?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxqdXBpdGVyJTIwY2xvdWRzfGVufDB8fHx8MTc1ODAwMjkxM3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "jupiter clouds"
     },
     {
       "id": "jupiter-2",
       "description": "Jupiter's moon Io with a volcanic eruption.",
-      "imageUrl": "https://picsum.photos/seed/jupiter-2/600/400",
+      "imageUrl": "https://images.unsplash.com/photo-1638892199372-6999a0cffa84?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxqdXBpdGVyJTIwbW9vbnxlbnwwfHx8fDE3NTgwMDI5MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "jupiter moon"
     },
     {
