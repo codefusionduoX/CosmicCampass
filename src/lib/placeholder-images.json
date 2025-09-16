@@ -1,3 +1,100 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "mercury-main",
+      "description": "A view of Mercury's cratered surface.",
+      "imageUrl": "https://picsum.photos/seed/mercury-main/800/800",
+      "imageHint": "mercury planet"
+    },
+    {
+      "id": "venus-main",
+      "description": "Venus shrouded in its thick, toxic atmosphere.",
+      "imageUrl": "https://picsum.photos/seed/venus-main/800/800",
+      "imageHint": "venus planet"
+    },
+    {
+      "id": "earth-main",
+      "description": "The Earth as seen from space, the 'Blue Marble'.",
+      "imageUrl": "https://picsum.photos/seed/earth-main/800/800",
+      "imageHint": "earth space"
+    },
+    {
+      "id": "mars-main",
+      "description": "The red planet Mars, showing its polar ice cap.",
+      "imageUrl": "https://picsum.photos/seed/mars-main/800/800",
+      "imageHint": "mars planet"
+    },
+    {
+      "id": "jupiter-main",
+      "description": "Jupiter and its Great Red Spot.",
+      "imageUrl": "https://picsum.photos/seed/jupiter-main/800/800",
+      "imageHint": "jupiter planet"
+    },
+    {
+      "id": "saturn-main",
+      "description": "Saturn and its prominent ring system.",
+      "imageUrl": "https://picsum.photos/seed/saturn-main/800/800",
+      "imageHint": "saturn planet"
+    },
+    {
+      "id": "uranus-main",
+      "description": "The pale blue-green sphere of Uranus.",
+      "imageUrl": "https://picsum.photos/seed/uranus-main/800/800",
+      "imageHint": "uranus planet"
+    },
+    {
+      "id": "neptune-main",
+      "description": "The deep blue of Neptune with faint clouds.",
+      "imageUrl": "https://picsum.photos/seed/neptune-main/800/800",
+      "imageHint": "neptune planet"
+    },
+    {
+      "id": "mars-1",
+      "description": "Surface of Mars with rocks and red dust.",
+      "imageUrl": "https://picsum.photos/seed/mars-1/600/400",
+      "imageHint": "mars surface"
+    },
+    {
+      "id": "mars-2",
+      "description": "Olympus Mons, a massive shield volcano on Mars.",
+      "imageUrl": "https://picsum.photos/seed/mars-2/600/400",
+      "imageHint": "mars volcano"
+    },
+    {
+      "id": "earth-1",
+      "description": "The Amazon rainforest from above.",
+      "imageUrl": "https://picsum.photos/seed/earth-1/600/400",
+      "imageHint": "earth rainforest"
+    },
+    {
+      "id": "earth-2",
+      "description": "City lights on Earth at night.",
+      "imageUrl": "https://picsum.photos/seed/earth-2/600/400",
+      "imageHint": "earth night"
+    },
+    {
+      "id": "jupiter-1",
+      "description": "A close-up of the swirling clouds of Jupiter.",
+      "imageUrl": "https://picsum.photos/seed/jupiter-1/600/400",
+      "imageHint": "jupiter clouds"
+    },
+    {
+      "id": "jupiter-2",
+      "description": "Jupiter's moon Io with a volcanic eruption.",
+      "imageUrl": "https://picsum.photos/seed/jupiter-2/600/400",
+      "imageHint": "jupiter moon"
+    },
+    {
+      "id": "saturn-1",
+      "description": "A detailed view of Saturn's rings.",
+      "imageUrl": "https://picsum.photos/seed/saturn-1/600/400",
+      "imageHint": "saturn rings"
+    },
+    {
+      "id": "saturn-2",
+      "description": "The hexagonal storm at Saturn's north pole.",
+      "imageUrl": "https://picsum.photos/seed/saturn-2/600/400",
+      "imageHint": "saturn storm"
+    }
+  ]
 }
