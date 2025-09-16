@@ -126,7 +126,7 @@ export function Planet3DView({ textureUrl, normalMapUrl, cloudTextureUrl, ringTe
       geometry.dispose();
       material.dispose();
       texture.dispose();
-      if (normalMapUrl) (material.normalMap as THREE.Texture).dispose();
+      if (normalMapUrl) (material.normalMap as THREE.Texture)?.dispose();
       if(cloudMesh) {
           (cloudMesh.material as THREE.MeshStandardMaterial).dispose();
           (cloudMesh.material as THREE.MeshStandardMaterial).map?.dispose();
