@@ -14,7 +14,11 @@ export const planets: Planet[] = [
     },
     image: 'mercury-main',
     texture: 'https://picsum.photos/seed/mercury_texture/2048/1024',
-    gallery: [],
+    normalMap: 'https://picsum.photos/seed/mercury_normal/2048/1024',
+    gallery: [
+      { id: 'mercury-1', imageHint: 'mercury surface' },
+      { id: 'mercury-2', imageHint: 'mercury impression' }
+    ],
     discoveries: [
       { year: '1631', event: 'First telescopic observations by Thomas Harriot and Galileo Galilei.' },
       { year: '1974', event: 'Mariner 10 becomes the first spacecraft to visit Mercury.' },
@@ -37,7 +41,11 @@ export const planets: Planet[] = [
     },
     image: 'venus-main',
     texture: 'https://picsum.photos/seed/venus_texture/2048/1024',
-    gallery: [],
+    cloudTexture: 'https://picsum.photos/seed/venus_clouds/2048/1024',
+    gallery: [
+      { id: 'venus-1', imageHint: 'venus surface' },
+      { id: 'venus-2', imageHint: 'venus clouds' }
+    ],
     discoveries: [
       { year: '1610', event: 'Galileo Galilei observes the phases of Venus, a landmark of heliocentrism.' },
       { year: '1970', event: 'Soviet Venera 7 becomes the first spacecraft to soft-land on another planet.' },
@@ -60,6 +68,7 @@ export const planets: Planet[] = [
     },
     image: 'earth-main',
     texture: 'https://picsum.photos/seed/earth_texture/2048/1024',
+    normalMap: 'https://picsum.photos/seed/earth_normal/2048/1024',
     gallery: [
       { id: 'earth-1', imageHint: 'earth rainforest' },
       { id: 'earth-2', imageHint: 'earth night' }
@@ -86,6 +95,7 @@ export const planets: Planet[] = [
     },
     image: 'mars-main',
     texture: 'https://picsum.photos/seed/mars_texture/2048/1024',
+    normalMap: 'https://picsum.photos/seed/mars_normal/2048/1024',
     gallery: [
       { id: 'mars-1', imageHint: 'mars surface' },
       { id: 'mars-2', imageHint: 'mars volcano' }
@@ -138,6 +148,7 @@ export const planets: Planet[] = [
     },
     image: 'saturn-main',
     texture: 'https://picsum.photos/seed/saturn_texture/2048/1024',
+    ringTexture: 'https://picsum.photos/seed/saturn_rings/2048/1024',
     gallery: [
       { id: 'saturn-1', imageHint: 'saturn rings' },
       { id: 'saturn-2', imageHint: 'saturn storm' }
@@ -164,7 +175,10 @@ export const planets: Planet[] = [
     },
     image: 'uranus-main',
     texture: 'https://picsum.photos/seed/uranus_texture/2048/1024',
-    gallery: [],
+    gallery: [
+      { id: 'uranus-1', imageHint: 'uranus surface' },
+      { id: 'uranus-2', imageHint: 'uranus impression' }
+    ],
     discoveries: [
       { year: '1781', event: 'Discovered by William Herschel, the first planet found with a telescope.' },
       { year: '1977', event: 'Uranus\'s rings are discovered by observers on Earth.' },
@@ -187,7 +201,10 @@ export const planets: Planet[] = [
     },
     image: 'neptune-main',
     texture: 'https://picsum.photos/seed/neptune_texture/2048/1024',
-    gallery: [],
+    gallery: [
+      { id: 'neptune-1', imageHint: 'neptune surface' },
+      { id: 'neptune-2', imageHint: 'neptune impression' }
+    ],
     discoveries: [
       { year: '1846', event: 'Discovered by Johann Galle based on calculations by Urbain Le Verrier and John Couch Adams.' },
       { year: '1989', event: 'Voyager 2 becomes the first and only spacecraft to visit Neptune, observing its Great Dark Spot.' },

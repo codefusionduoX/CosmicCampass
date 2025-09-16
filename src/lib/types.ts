@@ -11,6 +11,9 @@ export interface Planet {
   };
   image: string;
   texture: string;
+  normalMap?: string;
+  cloudTexture?: string;
+  ringTexture?: string;
   gallery: { id: string; imageHint: string }[];
   discoveries: {
     year: string;

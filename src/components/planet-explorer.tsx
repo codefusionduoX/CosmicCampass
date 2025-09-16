@@ -36,7 +36,14 @@ export function PlanetExplorer() {
               <CardDescription>Click and drag to rotate the planet.</CardDescription>
             </CardHeader>
             <CardContent>
-              <Planet3DView textureUrl={selectedPlanet.texture} key={selectedPlanet.id} />
+              <Planet3DView 
+                planetId={selectedPlanet.id}
+                textureUrl={selectedPlanet.texture} 
+                normalMapUrl={selectedPlanet.normalMap}
+                cloudTextureUrl={selectedPlanet.cloudTexture}
+                ringTextureUrl={selectedPlanet.ringTexture}
+                key={selectedPlanet.id} 
+              />
             </CardContent>
           </Card>
           <DiscoveryTimeline planet={selectedPlanet} />
