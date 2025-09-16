@@ -63,13 +63,13 @@
     {
       "id": "earth-1",
       "description": "The Amazon rainforest from above.",
-      "imageUrl": "https://picsum.photos/seed/earth-1/600/400",
+      "imageUrl": "https://images.unsplash.com/photo-1744934196514-d541c01eec24?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZWFydGglMjByYWluZm9yZXN0fGVufDB8fHx8MTc1ODAwMTc1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "earth rainforest"
     },
     {
       "id": "earth-2",
       "description": "City lights on Earth at night.",
-      "imageUrl": "https://picsum.photos/seed/earth-2/600/400",
+      "imageUrl": "https://images.unsplash.com/photo-1711330980173-f308124e153d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZWFydGglMjBuaWdodHxlbnwwfHx8fDE3NTgwMDE3NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "earth night"
     },
     {
