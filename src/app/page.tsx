@@ -8,16 +8,20 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 export default function Home() {
   return (
     <div className="min-h-screen bg-background text-foreground flex flex-col">
-      <header className="py-6 px-4 md:px-8 border-b border-border/50 sticky top-0 bg-background/80 backdrop-blur-sm z-20">
-        <div className="container mx-auto flex items-center gap-4">
-          <div className="p-2 bg-accent/20 rounded-lg">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="hsl(var(--accent))" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-              <path d="M12 18a6 6 0 1 0 0-12 6 6 0 0 0 0 12Z"/>
-              <path d="M19.07 4.93a10 10 0 0 0-16.25 11.25"/>
-              <path d="m5 21 3-3"/>
-              <path d="m16 8 5-5"/>
-            </svg>
-          </div>
+      <header className="py-4 px-4 md:px-8 border-b border-border/50 sticky top-0 bg-background/80 backdrop-blur-sm z-20">
+        <div className="container mx-auto flex items-center gap-2">
+          <svg width="42" height="42" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style={{ stopColor: "hsl(var(--primary))", stopOpacity: 1 }} />
+                <stop offset="100%" style={{ stopColor: "hsl(var(--accent))", stopOpacity: 1 }} />
+              </linearGradient>
+            </defs>
+            <path d="M20,80 V20 H80" stroke="url(#logoGradient)" strokeWidth="4" fill="none" strokeLinecap="round" />
+            <path d="M80,20 V80 H20" stroke="url(#logoGradient)" strokeWidth="4" fill="none" strokeLinecap="round" transform="rotate(180 50 50)" />
+            <text x="50" y="55" fontFamily="Poppins, sans-serif" fontSize="40" fontWeight="600" fill="url(#logoGradient)" textAnchor="middle" alignmentBaseline="middle"> C </text>
+            <text x="50" y="95" fontFamily="Poppins, sans-serif" fontSize="12" fontWeight="400" fill="hsl(var(--foreground))" textAnchor="middle" letterSpacing="4"> CFD </text>
+          </svg>
           <h1 className="text-3xl font-headline font-bold">
             Cosmic Compass
           </h1>
